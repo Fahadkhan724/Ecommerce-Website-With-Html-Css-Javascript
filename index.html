@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="stylesheet.css">
+    <title>Buy or Bye</title>
+</head>
+<body>
+
+    <header class="header">
+      <nav class="nav">
+        <div class="logo">
+            <img src="https://websitedemos.net/clothing-store-04/wp-content/uploads/sites/1538/2025/05/header-logo.svg" alt="">
+        </div>
+        <div class="middle-nav">
+          <a href="#">Home</a>
+          <a href="#">Shop</a>
+          <a href="#">Blog</a>
+          <a href="#">About</a>
+          <a href="#">FAQ's</a>
+          <a href="#">Contact</a>
+        </div>
+        <div class="right-nav">
+          <i class="fa-solid fa-user"></i>
+            <a href="/cart.html" class="fa-solid fa-basket-shopping top">
+              <span id="carticon">0</span>
+            </a>
+        </div>
+      </nav>
+    </header>
+
+    <div class="discount">
+        <p>✦ Get 15% off on your first order ✦</p>
+    </div>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="overlay"></div>
+        <div class="hero-text">
+          <h1>Timeless Fashion for the<br>Modern Wardrobe</h1>
+          <p>Discover timeless fashion for Men, Women, and Kids – crafted for comfort, designed for confidence.</p>
+          <button>Explore the Collection</button>
+        </div>
+    </section>
+
+    <!-- New Arrivals -->
+    <section class="new-arrive">
+        <div class="new-text">
+          <h2>New Arrivals</h2>
+          <button>See What's New</button>
+        </div>
+        <p class="para">Be the first to wear this season's latest looks. Handpicked and freshly styled.</p>
+
+        <div class="wrapper">
+        <div >
+          <select class="low" id="low" >
+            <option  value="low">Low to High</option>
+            <option value="high">High to Low</option>
+          </select>
+        </div>
+
+          <div class="btns">
+            <button class="btn men" id="man">Men</button>
+            <button class="btn woman" id="woman">Women</button>
+            <button class="btn all" id="all">All</button>
+          </div>
+        </div>
+
+        <div class="container" id="container">
+          
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
